@@ -1,0 +1,118 @@
+.first-container {
+  font-family: Arial, sans-serif;
+  background-color: rgb(242, 215, 215);
+  padding: 40px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header + Input */
+.second-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.second-container h1 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Input styling */
+.input-container {
+  padding: 10px;
+  border: 2px solid #888;
+  border-radius: 8px;
+  width: 550px;
+  margin-left: 250px;
+  font-size: 16px;
+}
+
+/* Add Button */
+.button-container1 {
+  background-color: #37543e;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.button-container1:hover {
+  background-color: #218838;
+}
+
+/* Task list */
+.ul-container {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  max-width: 800px;
+  max-height: 1000px;
+}
+
+.ul-container li {
+  background-color: #f5f7fa;
+  border: 1px solid #ccc;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.ul-container li:hover {
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Task text with toggle effect */
+.ul-container span {
+  flex-grow: 1;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* If task is completed, line-through */
+.ul-container span.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Buttons inside list */
+.button-container2 {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  margin-left: 10px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.button-container2:hover {
+  background-color: #d7d3d3;
+}
+
+/* Re-add button (➕) styling override */
+.button-container2:first-of-type {
+  background-color: #007bff;
+}
+
+.button-container2:first-of-type:hover {
+  background-color: #d7d7d7;
+}
+
+
